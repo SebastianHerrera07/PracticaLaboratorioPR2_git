@@ -9,3 +9,5 @@
 - **Ejecución:**
   ```bash
   python ejercicio_1_32124418.py
+
+  - Estado de ramas: `feat/dron` (PR #1 fusionado a `main`) · `feat/rover-mision` (PR #2 en revisión/cierre).
